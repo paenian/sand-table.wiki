@@ -1,7 +1,9 @@
 # Tools
 * 1/8" drill bit (3mm)
 * 13/16" drill bit (5mm)
+* 1 1/8" hole saw
 * Drill
+* Center Punch
 * Table Saw
 * Drill_guide.stl
 
